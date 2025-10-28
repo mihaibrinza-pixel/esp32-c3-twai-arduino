@@ -78,6 +78,7 @@ namespace SchedulerManager {
         createTask("CanMainTask",  CanManager::canMainTask,   2, 4096, &canMainHandle);
         createTask("CanRecvTask",  CanManager::canReceiveTask,1, 4096, &canRecvHandle);
        // createTask("MonitorTask", SystemMonitorTask, 1, 2048, nullptr);
+       //
 
         Serial.println("SchedulerManager ready");
     }
